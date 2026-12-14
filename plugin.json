@@ -20,7 +20,7 @@
         "category": "Shopping",
         "capabilities": ["Search listings", "Compare aircraft", "Track listing changes", "Create and publish listings"],
         "websiteURL": "https://planescout.com",
-        "supportURL": "https://planescout.com/ai",
+        "supportURL": "https://github.com/rmacy/planescout-plugin/issues",
         "privacyPolicyURL": "https://planescout.com/privacy",
         "termsOfServiceURL": "https://planescout.com/terms",
         "defaultPrompt": [

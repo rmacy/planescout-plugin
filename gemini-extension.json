@@ -5,7 +5,7 @@
   "mcpServers": {
     "planescout": {
       "type": "http",
-      "url": "https://planescout.com/mcp/search"
+      "url": "https://www.planescout.com/mcp/search"
     }
   }
 }

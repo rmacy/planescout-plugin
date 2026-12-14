@@ -8,7 +8,7 @@ Each result links to a listing. Prices are asking prices in USD. A sale can be p
 
 **[Try a search in chat](https://planescout.com/ai)** or add one of the following Streamable HTTP servers:
 
-- **Search only:** `https://planescout.com/mcp/search`. No account or API key required.
+- **Search only:** `https://www.planescout.com/mcp/search`. No account or API key required.
 - **Search and account tools:** `https://planescout.com/mcp`. You can search before you sign in.
   ChatGPT, Codex, Claude and Claude Code support PlaneScout account access.
 
@@ -64,4 +64,4 @@ To add a photo or edit the draft, open the edit link. After an edit, publish on 
 To stop account access, open [Connected chat apps](https://planescout.com/oauth/connections) and select **Disconnect**.
 Access also ends when the original sign-in session ends.
 
-[Setup and help](https://planescout.com/ai) · [Privacy Policy](https://planescout.com/privacy) · [Terms of Use](https://planescout.com/terms)
+[Get help](https://github.com/rmacy/planescout-plugin/issues) · [Privacy Policy](https://planescout.com/privacy) · [Terms of Use](https://planescout.com/terms)
