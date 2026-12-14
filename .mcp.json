@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "planescout": {
+      "type": "http",
+      "url": "https://planescout.com/mcp"
+    }
+  }
+}

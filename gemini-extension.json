@@ -1,0 +1,11 @@
+{
+  "name": "planescout",
+  "version": "1.0.0",
+  "description": "Search aircraft and aviation parts for sale. Compare asking prices, equipment, hours and locations with links to PlaneScout listings.",
+  "mcpServers": {
+    "planescout": {
+      "type": "http",
+      "url": "https://planescout.com/mcp/search"
+    }
+  }
+}

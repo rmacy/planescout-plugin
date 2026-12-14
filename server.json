@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.planescout/planescout",
+  "title": "PlaneScout",
+  "description": "Search aircraft and parts for sale, compare asking prices, and follow or post listings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://planescout.com/ai",
+  "icons": [
+    {
+      "src": "https://planescout.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://planescout.com/mcp"
+    }
+  ]
+}

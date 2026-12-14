@@ -1,0 +1,15 @@
+{
+  "name": "planescout",
+  "description": "Connect Claude Code to aircraft and aviation parts listings on PlaneScout.",
+  "owner": {
+    "name": "PlaneScout LLC",
+    "url": "https://planescout.com"
+  },
+  "plugins": [
+    {
+      "name": "planescout",
+      "source": "./",
+      "description": "Search and compare aircraft and aviation parts for sale on PlaneScout."
+    }
+  ]
+}

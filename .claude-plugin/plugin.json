@@ -1,0 +1,15 @@
+{
+  "name": "planescout",
+  "version": "1.0.0",
+  "description": "Search aircraft and aviation parts for sale. Sign in to follow listings or create a post on PlaneScout.",
+  "author": {
+    "name": "PlaneScout LLC",
+    "url": "https://planescout.com"
+  },
+  "homepage": "https://planescout.com/ai",
+  "privacyPolicyUrl": "https://planescout.com/privacy",
+  "license": "LicenseRef-Proprietary",
+  "icon": "./assets/planescout.png",
+  "repository": "https://github.com/rmacy/planescout-plugin",
+  "keywords": ["aviation", "aircraft", "airplanes", "avionics", "listings"]
+}
