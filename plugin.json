@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Search PlaneScout for aircraft and aviation parts. Compare asking prices, track listings and create posts from chat.",
   "author": {
-    "name": "PlaneScout LLC",
+    "name": "PlaneScout",
     "url": "https://planescout.com"
   },
   "homepage": "https://planescout.com/ai",
@@ -16,7 +16,7 @@
         "displayName": "PlaneScout",
         "shortDescription": "Compare aircraft for sale",
         "longDescription": "Find aircraft and aviation parts on PlaneScout. Compare asking prices, locations, airframe hours and equipment. PlaneScout groups matching offers for the same aircraft and links to each result. Prices are asking prices in USD. A sale can be pending. Search without an account. Sign in to follow listings, review changes, create private drafts or publish a listing. PlaneScout does not handle payments or complete aircraft sales.",
-        "developerName": "PlaneScout LLC",
+        "developerName": "PlaneScout",
         "category": "Shopping",
         "capabilities": ["Search listings", "Compare aircraft", "Track listing changes", "Create and publish listings"],
         "websiteURL": "https://planescout.com",
